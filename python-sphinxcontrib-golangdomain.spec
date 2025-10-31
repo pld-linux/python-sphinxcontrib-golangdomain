@@ -56,17 +56,6 @@ Ten pakiet zawiera rozszerzenie Sphinksa sphinxcontrib-golangdomain.
 
 To rozszerzenie dodaje do Sphinksa domenę Golang.
 
-%package apidocs
-Summary:	API documentation for Python sphinxcontrib-golangdomain module
-Summary(pl.UTF-8):	Dokumentacja API modułu Pythona sphinxcontrib-golangdomain
-Group:		Documentation
-
-%description apidocs
-API documentation for Python sphinxcontrib-golangdomain module.
-
-%description apidocs -l pl.UTF-8
-Dokumentacja API modułu Pythona sphinxcontrib-golangdomain.
-
 %prep
 %setup -q -n sphinxcontrib-golangdomain-%{version}
 
